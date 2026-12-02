@@ -1,0 +1,29 @@
+PAINEL DE GESTÃO DAS TRANSFERÊNCIAS — REGIÃO SUDESTE
+Versão: 2026-12-02_01
+
+ESTADOS:
+- Espírito Santo: 78 municípios
+- Minas Gerais: 853 municípios
+- Rio de Janeiro: 92 municípios
+- São Paulo: 645 municípios
+- Total: 1.668 municípios
+
+ALTERAÇÕES APLICADAS NESTA VERSÃO:
+- Mantidas integralmente as camadas, geometrias, cores, simbologia e rótulos exportados pelo QGIS.
+- Adicionado somente o padrão visual/organizacional do popup já usado no painel regional Sul/Maranhão.
+- Adicionado título regional e controle de cache no index.html.
+- Não houve alteração dos arquivos das camadas nem dos arquivos *_style.js.
+
+VALIDAÇÕES:
+- Sem municípios duplicados nas quatro camadas.
+- QTD_TOTAL = MUN_QTD_TOTAL + OUT_QTD_TOTAL em todos os 1.668 municípios.
+- QTD_EM_EXECUCAO = MUN_QTD_EM_EXECUCAO + OUT_QTD_EM_EXECUCAO em todos os 1.668 municípios.
+- Resumos de situações municipais e de outros proponentes fecham com os respectivos totais.
+- Relações de entidades conferem com OUT_QTD_PROPONENTES nos municípios com outros proponentes.
+- Textos longos preservados, inclusive capitais e grandes centros.
+
+OBSERVAÇÃO:
+O campo QTDexec, utilizado pela simbologia/rótulo do QGIS, foi mantido exatamente como veio da exportação. Nesta base ele corresponde à quantidade total em execução no território. O popup separa a Gestão Municipal dos Outros Proponentes.
+
+PUBLICAÇÃO NO GITHUB:
+Descompacte este ZIP e envie o CONTEÚDO para a raiz do repositório/pasta do painel. O index.html deve permanecer na raiz.
